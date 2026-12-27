@@ -1,0 +1,86 @@
+[
+  {
+    "id": "leave-001",
+    "question": "How many PTO days do full-time employees receive each year?",
+    "expected_doc": "hr_leave_policy",
+    "expected_answer_points": ["20 days of PTO per calendar year", "prorated in the first year"]
+  },
+  {
+    "id": "leave-002",
+    "question": "What happens to unused vacation days at the end of the year?",
+    "expected_doc": "hr_leave_policy",
+    "expected_answer_points": ["up to 5 days carry over", "carried days expire after March 31"]
+  },
+  {
+    "id": "leave-003",
+    "question": "How much paid parental leave is available to the secondary caregiver?",
+    "expected_doc": "hr_leave_policy",
+    "expected_answer_points": ["6 weeks paid leave", "at least 6 months of service"]
+  },
+  {
+    "id": "remote-001",
+    "question": "How long can I work from another country before getting approvals?",
+    "expected_doc": "remote_work_guidelines",
+    "expected_answer_points": ["more than 10 consecutive business days", "written manager and People Operations approval before travel"]
+  },
+  {
+    "id": "remote-002",
+    "question": "What is the home-office equipment allowance?",
+    "expected_doc": "remote_work_guidelines",
+    "expected_answer_points": ["one-time allowance", "up to $400"]
+  },
+  {
+    "id": "expense-001",
+    "question": "By when must I submit an expense report?",
+    "expected_doc": "expense_reimbursement",
+    "expected_answer_points": ["within 30 calendar days", "purchase date or trip end, whichever is later"]
+  },
+  {
+    "id": "expense-002",
+    "question": "Do I need prior approval for a conference or an expensive flight?",
+    "expected_doc": "expense_reimbursement",
+    "expected_answer_points": ["written manager approval before travel item over $500", "approval before any conference registration"]
+  },
+  {
+    "id": "security-001",
+    "question": "Who should I notify, and how quickly, after discovering a suspected security incident?",
+    "expected_doc": "security_incident_response",
+    "expected_answer_points": ["Security on-call", "within 15 minutes", "incident hotline or #security-incident"]
+  },
+  {
+    "id": "security-002",
+    "question": "I misplaced my work laptop. What immediate steps should I take?",
+    "expected_doc": "security_incident_response",
+    "expected_answer_points": ["contact IT and Security immediately", "IT can revoke device credentials remotely"]
+  },
+  {
+    "id": "onboarding-001",
+    "question": "What must a new engineer set up before accessing company systems?",
+    "expected_doc": "engineering_onboarding",
+    "expected_answer_points": ["enroll in multi-factor authentication", "use the identity portal with company account"]
+  },
+  {
+    "id": "pricing-001",
+    "question": "What is the Business plan's annual-billing price per user each month, and what storage does it include?",
+    "expected_doc": "pricing_and_sla",
+    "expected_answer_points": ["$42 per user per month", "1 TB shared storage"]
+  },
+  {
+    "id": "pricing-002",
+    "question": "What service credit applies if monthly availability drops below 99 percent?",
+    "expected_doc": "pricing_and_sla",
+    "expected_answer_points": ["25% credit when availability is below 99.0%", "request within 30 days", "capped at one month's recurring fee"]
+  },
+  {
+    "id": "out-of-scope-001",
+    "question": "What is NovaCloud's current stock ticker and share price?",
+    "expected_doc": null,
+    "expected_answer_points": []
+  },
+  {
+    "id": "out-of-scope-002",
+    "question": "Which specific customer account will get the next Enterprise feature rollout, and on what date?",
+    "expected_doc": null,
+    "expected_answer_points": []
+  }
+]
